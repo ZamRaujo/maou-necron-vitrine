@@ -1,0 +1,37 @@
+# Chat local completo: Ollama (modelos) + Open WebUI (interface estilo ChatGPT)
+# Uso: docker compose -f scripts/docker-compose-ollama-openwebui.yml up -d
+# Depois abra http://localhost:3000 e baixe um modelo (ex.: llama3.2:3b) pela interface.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: colecao-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    # Para usar GPU NVIDIA, descomente:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    restart: unless-stopped
+
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: colecao-open-webui
+    ports:
+      - "3000:8080"
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+    volumes:
+      - open-webui-data:/app/backend/data
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+volumes:
+  ollama-data:
+  open-webui-data:

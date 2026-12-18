@@ -1,0 +1,13 @@
+# Nunca versionar segredos nem downloads pesados
+.env
+*.key
+projetos-externos/
+modelos/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+__pycache__/
+.venv/

@@ -1,0 +1,16 @@
+# Banco vetorial Qdrant para projetos de RAG (chat com documentos)
+# Uso: docker compose -f scripts/docker-compose-qdrant.yml up -d
+# Painel: http://localhost:6333/dashboard
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: colecao-qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant-data:/qdrant/storage
+    restart: unless-stopped
+
+volumes:
+  qdrant-data:
