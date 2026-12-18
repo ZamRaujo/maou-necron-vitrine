@@ -8,6 +8,7 @@
 header{padding:36px 20px 18px;text-align:center;background:radial-gradient(600px 300px at 50% -50px,#7c3aed55,transparent)}
 h1{margin:0;font-size:clamp(30px,7vw,52px);letter-spacing:2px;background:linear-gradient(90deg,#e9d5ff,#a855f7,#e9d5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:#cdb8f5;max-width:640px;margin:12px auto}
+.notice{max-width:760px;margin:14px auto 4px;background:#2a1454;border:1px solid #7c3aed;border-radius:14px;padding:13px 16px;color:#e9d5ff;font-size:14px;line-height:1.55;text-align:left}
 .actions a{display:inline-block;margin:6px;padding:11px 18px;border-radius:999px;background:#7c3aed;color:#fff;text-decoration:none;font-weight:600}
 .actions a.ghost{background:transparent;border:1px solid #a855f7;color:#e9d5ff}
 main{max-width:1080px;margin:0 auto;padding:10px 16px 40px}
@@ -31,13 +32,15 @@ footer{text-align:center;color:#9d7fe0;padding:26px;font-size:13px}
 </style></head><body>
 <header><h1>MAOU NECRON</h1>
 <p class="sub">Coleção de inteligência artificial open source: <strong>100 projetos</strong> em 7 categorias, mais <strong>25 projetos sem GPU forte</strong> — com licença, peso, hardware e link oficial de cada um.</p>
+<div class="notice"><strong>Aviso:</strong> os projetos listados aqui são <strong>open source</strong> e pertencem aos seus respectivos autores e comunidades. O <strong>MAOU NECRON não é dono</strong> desses repositórios — apenas cataloga e utiliza os projetos, sempre apontando para os links oficiais. Respeite a licença de cada projeto.</div>
 <div class="actions"><a href="https://nec-agente.pages.dev" target="_blank" rel="noopener">Conversar com o Nec</a><a class="ghost" href="#colecao">Ver a coleção</a><a class="ghost" href="MAOU-NECRON-indice-para-agentes.md">Índice para agentes</a><a class="ghost" href="https://github.com/ZamRaujo/maou-necron-vitrine/archive/refs/heads/main.zip">Baixar ZIP</a></div>
 </header><main>
 <div class="stats"><div class="stat"><b>100</b>projetos catalogados</div><div class="stat"><b>7</b>categorias</div><div class="stat"><b>25</b>sem GPU forte</div><div class="stat"><b>1</b>agente próprio: Nec</div></div>
 <div class="box"><h2 style="margin-top:0">O que é este link</h2>
 <p>Esta é a <strong>vitrine pública permanente</strong> do repositório privado <code>maou-necron</code>, publicada no repositório <a href="https://github.com/ZamRaujo/maou-necron-vitrine" style="color:#d8b4fe">maou-necron-vitrine</a>. Qualquer pessoa ou agente de IA pode visualizar o catálogo por aqui, sem conta no GitHub, e baixar tudo em ZIP. O código-fonte completo do projeto original continua no repositório privado.</p>
 <p>Estrutura do repositório: <code>colecao-ia-completa/</code> (fichas dos 100 projetos, guias por plataforma, scripts e notebooks), <code>colecao-ia-sem-gpu/</code> (25 projetos leves) e <code>meu-agente-ia/</code> (código do Nec).</p>
-<p>Licenças conferidas em 17/12/2026. A licença do código nem sempre é a dos pesos/modelos — confira no link oficial antes de uso comercial. Projeto pesado não roda direto em celular; as fichas indicam caminho grátis de nuvem quando existe.</p></div>
+<p>Licenças conferidas em 17/12/2026. A licença do código nem sempre é a dos pesos/modelos — confira no link oficial antes de uso comercial. Projeto pesado não roda direto em celular; as fichas indicam caminho grátis de nuvem quando existe.</p>
+<p><strong>Aviso de autoria:</strong> nenhum dos projetos catalogados pertence ao MAOU NECRON. São projetos open source de terceiros, usados e referenciados aqui com os links oficiais e as licenças de cada um.</p></div>
 <nav><a href="#llms-e-chat">LLMs e chat (12)</a><a href="#agentes-e-c-digo">Agentes e código (22)</a><a href="#imagem">Imagem (13)</a><a href="#v-deo-e-avatar">Vídeo e avatar (13)</a><a href="#udio-m-sica-e-voz">Áudio, música e voz (24)</a><a href="#vis-o-e-documentos">Visão e documentos (6)</a><a href="#ml-base-e-jogos">ML base e jogos (10)</a><a href="#sem-gpu">Sem GPU forte (25)</a></nav>
 <input id="busca" type="search" placeholder="Buscar projeto, ex.: Whisper, Ollama, imagem...">
 <div id="colecao"><section id="llms-e-chat"><h2>LLMs e chat <span>(12)</span></h2><div class="grid"><article class="card" data-search="anythingllm app privado all-in-one para conversar com seus documentos (rag) e criar agentes. mit">
@@ -145,7 +148,7 @@ footer{text-align:center;color:#9d7fe0;padding:26px;font-size:13px}
 <div class="box"><h2 style="margin-top:0">Nec — o agente do MAOU NECRON</h2>
 <p>O Nec é o agente de IA próprio deste projeto e consulta este mesmo catálogo, citando apenas os links oficiais listados aqui.</p>
 <p><a class="btn" href="https://nec-agente.pages.dev" target="_blank" rel="noopener">Abrir o Nec</a></p></div>
-</main><footer>MAOU NECRON · Vitrine permanente publicada em 18/12/2026 · <a href="https://github.com/ZamRaujo/maou-necron-vitrine" style="color:#d8b4fe">github.com/ZamRaujo/maou-necron-vitrine</a> · Repositório original privado</footer>
+</main><footer>MAOU NECRON · Vitrine permanente publicada em 18/12/2026 · <a href="https://github.com/ZamRaujo/maou-necron-vitrine" style="color:#d8b4fe">github.com/ZamRaujo/maou-necron-vitrine</a> · Repositório original privado · Projetos open source pertencem aos seus autores</footer>
 <script>
 const q=document.getElementById('busca');
 q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();document.querySelectorAll('.card').forEach(c=>{c.classList.toggle('hide',!!v&&!c.dataset.search.includes(v))});});

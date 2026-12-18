@@ -5,6 +5,11 @@ Este índice mostra a estrutura e o catálogo do repositório para qualquer pess
 ou agente de IA visualizar sem precisar de conta no GitHub. O código-fonte
 completo continua no repositório privado.
 
+> **Aviso:** os projetos listados aqui são open source e pertencem aos seus
+> respectivos autores e comunidades. O MAOU NECRON não é dono desses
+> repositórios — apenas cataloga e utiliza os projetos, sempre apontando
+> para os links oficiais. Respeite a licença de cada projeto.
+
 Publicado em 18/12/2026. Licenças e dados dos projetos conferidos em 17/12/2026 —
 confira sempre a licença atual no link oficial antes de uso comercial.
 
@@ -21,6 +26,9 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 
 ## Como um agente deve usar este índice
 
+- Os projetos pertencem aos seus autores e comunidades originais; o MAOU
+  NECRON apenas cataloga e utiliza projetos open source, sem ser dono dos
+  repositórios listados. Nunca atribua a autoria deles ao MAOU NECRON.
 - Cite **apenas** os links oficiais listados aqui. Não invente links de projetos.
 - A licença do código nem sempre é a licença dos pesos/modelos. A coluna Licença
   avisa quando os pesos são não comerciais.
