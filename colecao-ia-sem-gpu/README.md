@@ -21,8 +21,6 @@ Como ler esta coleção:
 - [Whisper](projetos/whisper/README.md) — Transcreve áudio e vídeo para texto em vários idiomas, incluindo português. (114.944 estrelas, MIT)
 - [Dify](projetos/dify/README.md) — Plataforma para montar assistentes e apps de IA com blocos visuais e pouquíssimo código. (163.201 estrelas, Apache 2.0 modificada)
 - [Coqui TTS](projetos/coqui-tts/README.md) — Texto para voz com vários modelos, incluindo clonagem de voz (XTTS). (46.339 estrelas, MPL-2.0 (código))
-- [Bark](projetos/bark/README.md) — Gera fala realista a partir de texto, com risos, pausas e efeitos. (39.412 estrelas, MIT)
-- [RVC](projetos/rvc/README.md) — Conversão de voz: transforma uma voz em outra com poucos minutos de treino. (39.672 estrelas, MIT)
 - [Gymnasium](projetos/gymnasium/README.md) — Ambientes para ensinar agentes de IA a jogar e decidir (sucessor do OpenAI Gym). (12.922 estrelas, MIT)
 - [Transformers](projetos/transformers/README.md) — Biblioteca com milhares de modelos prontos de texto, imagem, áudio e vídeo. (169.931 estrelas, Apache 2.0)
 - [PyTorch](projetos/pytorch/README.md) — Framework de deep learning usado por quase todos os projetos desta coleção. (106.060 estrelas, BSD)
@@ -42,6 +40,8 @@ Como ler esta coleção:
 - [Wav2Lip](projetos/wav2lip/README.md) — Sincroniza os lábios de um vídeo com um áudio novo (dublagem visual). (13.315 estrelas, Uso comercial restrito)
 - [OpenHands](projetos/openhands/README.md) — Agente de IA que programa: lê tarefas, escreve e testa código. (95.731 estrelas, MIT)
 - [AutoGPT](projetos/autogpt/README.md) — Plataforma de agentes que pesquisam, criam conteúdo e executam fluxos. (188.554 estrelas, Polyform Shield (plataforma))
+- [Bark](projetos/bark/README.md) — Gera fala realista a partir de texto, com risos, pausas e efeitos. (39.412 estrelas, MIT)
+- [RVC](projetos/rvc/README.md) — Conversão de voz: transforma uma voz em outra com poucos minutos de treino. (39.672 estrelas, MIT)
 
 ## Ficaram fora deste filtro
 

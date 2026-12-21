@@ -180,7 +180,7 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 
 ## Coleção sem GPU forte — 25 projetos
 
-### Grupo A — roda sem GPU forte na sua máquina (16)
+### Grupo A — roda sem GPU forte na sua máquina (14)
 
 - **llama.cpp** — Motor leve para rodar modelos de linguagem (LLMs) em CPU e celular. (139.478 estrelas, MIT)
 - **Ollama** — Roda modelos de conversa (Qwen, Gemma, DeepSeek, gpt-oss) no seu computador com um comando. (190.432 estrelas, MIT)
@@ -189,8 +189,6 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 - **Whisper (OpenAI)** — Transcreve áudio e vídeo para texto em vários idiomas, incluindo português. (114.944 estrelas, MIT)
 - **Dify** — Plataforma para montar assistentes e apps de IA com blocos visuais e pouquíssimo código. (163.201 estrelas, Apache-2.0 modificada)
 - **Coqui TTS** — Texto para voz com vários modelos, incluindo clonagem de voz (XTTS). (46.339 estrelas, MPL-2.0 (código))
-- **Bark** — Gera fala realista a partir de texto, com risos, pausas e efeitos. (39.412 estrelas, MIT)
-- **RVC** — Conversão de voz: transforma uma voz em outra com poucos minutos de treino. (39.672 estrelas, MIT)
 - **Gymnasium** — Ambientes para ensinar agentes de IA a jogar e decidir (sucessor do OpenAI Gym). (12.922 estrelas, MIT)
 - **Transformers** — Biblioteca com milhares de modelos prontos de texto, imagem, áudio e vídeo. (169.931 estrelas, Apache-2.0)
 - **PyTorch** — Framework de deep learning usado por quase todos os projetos desta coleção. (106.060 estrelas, BSD-style)
@@ -199,7 +197,7 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 - **CrewAI** — Framework para equipes de agentes com papéis trabalhando juntos. (61.969 estrelas, MIT)
 - **browser-use** — Permite que agentes de IA naveguem em sites: abrir páginas, clicar e preencher formulários. (123.710 estrelas, MIT)
 
-### Grupo B — GPU emprestada grátis (Colab, Spaces ou nuvem) (9)
+### Grupo B — GPU emprestada grátis (Colab, Spaces ou nuvem) (11)
 
 - **Fooocus** — Gerador de imagens simples: prompt entra, imagem sai, sem ajustes complicados. (54.122 estrelas, GPL-3.0)
 - **ComfyUI** — Gerador de imagem/vídeo por blocos ligados (nós), o mais poderoso e modular. (151.669 estrelas, GPL-3.0)
@@ -210,6 +208,8 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 - **Wav2Lip** — Sincroniza os lábios de um vídeo com um áudio novo (dublagem visual). (13.315 estrelas, Pesquisa/não comercial — sem licença no repositório)
 - **OpenHands** — Agente de IA que programa: lê tarefas, escreve e testa código. (95.731 estrelas, MIT)
 - **AutoGPT** — Plataforma de agentes que pesquisam, criam conteúdo e executam fluxos. (188.554 estrelas, Polyform Shield (plataforma))
+- **Bark** — Gera fala realista a partir de texto, com risos, pausas e efeitos. (39.412 estrelas, MIT)
+- **RVC** — Conversão de voz: transforma uma voz em outra com poucos minutos de treino. (39.672 estrelas, MIT)
 
 ## Nec — agente de IA do MAOU NECRON
 
