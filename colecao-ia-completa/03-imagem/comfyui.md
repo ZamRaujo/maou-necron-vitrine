@@ -2,7 +2,7 @@
 
 **O que faz:** Interface de nos para gerar imagem e video com modelos de difusao. O mais poderoso e flexivel.
 
-- **Repositório oficial:** https://github.com/comfyanonymous/ComfyUI
+- **Repositório oficial:** https://github.com/Comfy-Org/ComfyUI
 - **Estrelas (dez/2026):** ~151,7k
 - **Licença:** GPL-3.0 (pesos variam por modelo)
 - **Peso:** Medio/Pesado

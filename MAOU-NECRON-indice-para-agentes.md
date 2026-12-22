@@ -91,7 +91,7 @@ As fichas completas de cada projeto estão nas pastas `colecao-ia-completa/` e
 
 | Projeto | O que faz | Licença | Peso | Link oficial |
 |---|---|---|---|---|
-| ComfyUI | Interface de nós para gerar imagem e vídeo com modelos de difusão. O mais poderoso e flexível. | GPL-3.0 (pesos variam por modelo) | Médio/Pesado | [oficial](https://github.com/comfyanonymous/ComfyUI) |
+| ComfyUI | Interface de nós para gerar imagem e vídeo com modelos de difusão. O mais poderoso e flexível. | GPL-3.0 (pesos variam por modelo) | Médio/Pesado | [oficial](https://github.com/Comfy-Org/ComfyUI) |
 | Diffusers | Biblioteca PyTorch oficial para modelos de difusão (imagem, vídeo, áudio). | Apache-2.0 (pesos por modelo) | Leve/Pesado (varia) | [oficial](https://github.com/huggingface/diffusers) |
 | FLUX | Modelos FLUX.1 de imagem de altíssima qualidade (Black Forest Labs). | Apache-2.0 (código); dev não comercial; schnell Apache-2.0 | Pesado | [oficial](https://github.com/black-forest-labs/flux) |
 | Fooocus | Geração de imagem SDXL simples, com foco no prompt. O mais fácil para começar. | GPL-3.0 (SDXL: OpenRAIL++) | Médio | [oficial](https://github.com/lllyasviel/Fooocus) |

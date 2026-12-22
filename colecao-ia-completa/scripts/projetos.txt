@@ -10,7 +10,7 @@ chatterbox;https://github.com/resemble-ai/chatterbox.git
 chroma;https://github.com/chroma-core/chroma.git
 cline;https://github.com/cline/cline.git
 cogvideox;https://github.com/THUDM/CogVideo.git
-comfyui;https://github.com/comfyanonymous/ComfyUI.git
+comfyui;https://github.com/Comfy-Org/ComfyUI.git
 continue;https://github.com/continuedev/continue.git
 coqui-tts;https://github.com/idiap/coqui-ai-TTS.git
 crewai;https://github.com/crewAIInc/crewAI.git
